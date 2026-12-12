@@ -1,7 +1,9 @@
 <h1 align="center">ai_video_production</h1>
 
 <p align="center">
-  <b>AI 影片製作 skill：需求分流 → 分鏡規格 → prompt 編譯 → 生成 → 交付前驗證，裝進你正在用的 AI agent。</b>
+  <b>AI 影片製作 skill：需求分流 → 分鏡規格 → prompt 編譯 → 生成 → 交付前驗證，裝進你正在用的 AI agent。</b><br>
+  本頁所有範例影片，都是用 <b>Muse</b> 實際跑出來的效果；但方法層與工具無關，
+  也可以搬到其他能生成影片的工具試試看（prompt 方言依工具自行調整）。
 </p>
 
 <p align="center">
@@ -38,6 +40,12 @@
 （每招標出處，見 [`references/sources.md`](references/sources.md)），
 加上實作一支 3 分鐘 AI 商戰短劇（18 鏡、逐鏡驗證）踩過的坑，
 整合成分流系統：**需求進來先分流，再選對的招**，而不是一招打天下。
+
+先講清楚定位：**這裡看到的範例——五支寶寶短片、40 秒介紹影片、3 分鐘商戰短劇——
+全部是用 Muse 實際生成、逐支驗證過的效果**，不是示意圖。
+但這套方法的骨架（需求分流／分鏡規格／prompt 編譯／交付前驗證）與生成工具無關：
+換成其他能生成影片的工具一樣可以試，差別只在 prompt 方言與額度規則需要依工具調整，
+方法與驗證紀律不用重學。
 
 - **L0 需求分流＋quota 治理** — 對白短劇／hero 特寫／搞笑短片／宣傳先分流；6 支一批、抽卡預算、批次確認寫死，避免額度燒完才發現方向錯。
 - **L1 敘事 → L2 分鏡** — 鏡頭規格欄位化、plan-as-data、備註迴圈（觀念致謝 [chenisan/13soul-storyboard-studio](https://github.com/chenisan/13soul-storyboard-studio)，見下方出處）。
@@ -107,8 +115,10 @@ AI 影片技巧，整理成 87 招索引（見 `references/sources.md`）。遵�
 ## 常見問題
 
 ### 只能用 Muse 嗎？
-skill 本體是純文字流程，任何能讀 SKILL.md 的 agent 都能用；
-生成端以 Muse Video 為例（6 支／批、滾動 24 小時 quota），換模型時改 L4 參數即可。
+範例影片確實都是用 Muse 跑出來的，這也是我們實測最完整的路徑。
+但 skill 本體是純文字流程，任何能讀 SKILL.md 的 agent 都能用；
+方法層（分流／分鏡／prompt 編譯／驗證）可以搬到其他影片生成工具試試看，
+生成端換模型時改 L4 參數與 prompt 方言即可（Muse Video 為例：6 支／批、滾動 24 小時 quota）。
 
 ### 中文對白為什麼聽起來含糊？
 模型系統性弱項（人名、專有名詞尤其明顯）。本 skill 的對策：台詞寫進 prompt 讓口型同步、
