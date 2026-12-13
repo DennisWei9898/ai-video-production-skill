@@ -120,3 +120,12 @@
 - **補挖：Pain Bro 提到的三個 Muse GitHub skill 實際內容（總覽）** — GitHub｜masonmosen/muse-video-prompt-skill（771 星，MIT）https://github.com/masonmosen/muse-video-prompt-skill ；LuoJiangYong/muse-video-skill（442 星，MIT）https://github.com/LuoJiangYong/muse-video-skill ；sonlovinbot-team/Muse-animated-short-film（299 星，MIT，越南作者 Đặng Hữu Sơn）https://github.com/sonlovinbot-team/Muse-animated-short-film ；入口出處為痛苦兄弟 Pain Bro（IG @pain_bro_official，2026-12-11）
 - **觀察：Maggie 是連載 AI 短劇的實作者（Offside 系列）** — Instagram｜Maggie（@magie_vivi）｜2026-11-22 至 12-09，Offside part 6 系列單支 2.7K–6.6K 讚｜https://www.instagram.com/reel/DgFda-tTUDD/
 - **追蹤結果：尤老師／Lisa 近期貼文無新招** — Instagram｜尤老師（@feifeifeifeifeichangbuke）2026-10 近期為電商短影音技巧；Lisa（@lisaworldverse）2026-11-25 至 12-11 為留言索取 prompt 的圖文（CARTOON/PROMPT/Angles/CONTENT），概念與已收一致、原文私訊制。
+
+## 2026-12-13 人物定型海巡（熱門優先，讚數/星數已查證）
+- **re-roll 挑一致性** — Threads｜Chris．AI探索家（@chris_ai_explorer）｜1118 讚｜https://www.threads.com/@chris_ai_explorer/post/Dgze3DalEad
+- **完整 character sheet** — Threads｜MS. Patty（@p______patty）｜281 讚｜https://www.threads.com/@p______patty/post/DgFJr-9ko_p
+- **Identity/Motion 分塊** — GitHub｜OSideMedia/higgsfield-ai-prompt-skill｜972★（已停維護）｜https://github.com/OSideMedia/higgsfield-ai-prompt-skill
+- **beats＋snapshot 接龍** — GitHub｜masonmosen/muse-video-prompt-skill｜788★｜https://github.com/masonmosen/muse-video-prompt-skill
+- **同光線參考圖＋專用參考組** — Facebook｜Anh Tuan（Muse AI Vietnam）｜2026-12-09｜https://www.facebook.com/groups/museaivietnam/permalink/1168672946088367/
+- **單張主參考、鎖臉三招** — Threads｜阿修（@leonblack48）｜24 讚｜https://www.threads.com/@leonblack48/post/Dg00FG4EkTi
+- **主描述逐字重用** — Facebook｜@EarnWithEbun｜https://www.facebook.com/reel/2586145965215410/
