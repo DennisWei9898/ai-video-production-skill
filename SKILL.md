@@ -20,6 +20,7 @@ description: AI 影片製作總 skill——依需求分流（中文對白短劇�
 | 中文對白短劇（多角色、口型同步、跨鏡一致） | L1 敘事 → L2 分鏡 → L3 對白模板 → L4 分批生成 → L5 驗證後製 | [references/dialogue-drama.md](references/dialogue-drama.md) |
 | 單人 hero 特寫（無對白或單句、微動作、電影感） | 直接 L3 攝影語言 → 生成挑片 → 抽幀驗證 | photographic_video_prompts skill（`~/workspace/custom-skills/photographic_video_prompts/SKILL.md`，引用不合併） |
 | 產品／活動／社群宣傳短片 | L2 輕量分鏡（規格欄位）→ L3 宣傳寫法（MVP 暫用對白模板的限制清單＋攝影語言組合，有真實需求再補專門模板） | [references/storyboard.md](references/storyboard.md) |
+| 動作復刻（參考影片動作換到新角色、逼近 motion control） | 量測 → 0.5–1s 逐幀拆解 → STORYBOARD 合約 → 角色鎖定＋2 張參考圖 → 一段一鏡頭生成 → 0.5s QC（快速段加密 0.1s）→ 組裝疊原音軌 | [references/motion-replication.md](references/motion-replication.md) |
 | 其他／不確定 | 先問清：有沒有對白？幾個人？要多長？發在哪？再歸入上列管線 | — |
 
 ## 硬限制（Muse Video，生成前先算帳）
@@ -73,6 +74,7 @@ L5 驗證/後製   Whisper 對台詞、F0、音量削波、抽幀；字幕燒錄
 
 - [references/dialogue-drama.md](references/dialogue-drama.md) — 對白短劇模板（固定描述、BEAT、閉唇、對白語言段、Audio block、字幕、BGM）
 - [references/storyboard.md](references/storyboard.md) — L2 分鏡規格欄位、plan 格式、資產庫、備註迴圈（致謝 13soul）
+- [references/motion-replication.md](references/motion-replication.md) — 動作復刻模組（量測先行、0.5–1s beats、歌詞驅動、角色定型、嚴格 QC；2026-12-13 車內復刻實測）
 - [references/verification.md](references/verification.md) — 交付前驗證清單與實作教訓
 - [references/sources.md](references/sources.md) — 87 招出處索引（平台/作者/連結/日期，依模組歸類）
 - photographic_video_prompts skill — hero 特寫攝影語言（獨立維護，本 skill 引用）
